@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "updatedAt": 1782042149679,
+  "files": {
+    "purpose.md": {
+      "hash": "77546dadbea32fdcf671400051e18f56",
+      "size": 324,
+      "mtimeMs": 1781971368536
+    },
+    "raw/sources/How the Tool Works (Architecture).md": {
+      "hash": "fc7db58e6f8640972dbee836ecccfe0d",
+      "size": 4935,
+      "mtimeMs": 1781971643851
+    },
+    "raw/sources/How to Use It (Workflow).md": {
+      "hash": "0678a8493a28c97e3c200c381ef4e818",
+      "size": 4642,
+      "mtimeMs": 1781971700899
+    },
+    "raw/sources/MetaTrader Tool — Start Here.md": {
+      "hash": "73b62c99a6977c1389afd30968e6a250",
+      "size": 2071,
+      "mtimeMs": 1781971537136
+    },
+    "raw/sources/Risk Management Explained.md": {
+      "hash": "16073228b08dd195d79e5f2f792e6066",
+      "size": 4062,
+      "mtimeMs": 1781971616291
+    },
+    "raw/sources/Technical Indicators Explained.md": {
+      "hash": "3130d21d558f52ba7676ebd8a1ecaa24",
+      "size": 4026,
+      "mtimeMs": 1781971588494
+    },
+    "raw/sources/The Components (Code Walkthrough).md": {
+      "hash": "7e7e3f7afecd22bec5d2171afa4a8d10",
+      "size": 5386,
+      "mtimeMs": 1781971674157
+    },
+    "raw/sources/Trading Concepts (Glossary).md": {
+      "hash": "af65c5e964af4cf3ddb30d7ff46702e9",
+      "size": 4312,
+      "mtimeMs": 1781971563046
+    },
+    "raw/sources/Why This Is Safe (and the Risks).md": {
+      "hash": "4ed79dd8f5ba26b0726b35031935f228",
+      "size": 3258,
+      "mtimeMs": 1781971722452
+    },
+    "schema.md": {
+      "hash": "74be8ad21cdd66495b0e39508ee783b9",
+      "size": 2078,
+      "mtimeMs": 1781971368536
+    },
+    "wiki/concepts/brain-hands-separation.md": {
+      "hash": "badf6737d725ec5b17b622b7f1329253",
+      "size": 2121,
+      "mtimeMs": 1782041805384
+    },
+    "wiki/concepts/fail-safe-ai-vetting.md": {
+      "hash": "3b061e13281e32ffd7ded519819c19ed",
+      "size": 1553,
+      "mtimeMs": 1782041805387
+    },
+    "wiki/concepts/hybrid-trading-system.md": {
+      "hash": "cb717892b600f28dbd6e9cf674a79842",
+      "size": 1673,
+      "mtimeMs": 1782041805381
+    },
+    "wiki/concepts/tick-loop.md": {
+      "hash": "7778a7e50ef0433a44588ccb8e918cbd",
+      "size": 1674,
+      "mtimeMs": 1782041805391
+    },
+    "wiki/entities/metaTrader-5.md": {
+      "hash": "f6e75c8acde69f895f356c15635bbd8c",
+      "size": 1160,
+      "mtimeMs": 1782041805355
+    },
+    "wiki/index.md": {
+      "hash": "d91e1fb23c75e4ae861b00fd75a7aee1",
+      "size": 93,
+      "mtimeMs": 1781971368518
+    },
+    "wiki/log.md": {
+      "hash": "aae2b950d0f99a090819c6633a7c7592",
+      "size": 49,
+      "mtimeMs": 1781971368520
+    },
+    "wiki/overview.md": {
+      "hash": "3a6b8de12b70516be93fe9f2f947b45c",
+      "size": 210,
+      "mtimeMs": 1781971368520
+    },
+    "wiki/sources/How the Tool Works (Architecture).md": {
+      "hash": "63f3a45a997f5ecc7ed302f87c17a2f2",
+      "size": 6563,
+      "mtimeMs": 1782042148834
+    }
+  }
+}

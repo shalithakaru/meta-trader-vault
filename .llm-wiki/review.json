@@ -1,0 +1,84 @@
+[
+  {
+    "type": "missing-page",
+    "title": "Hybrid Trading System vs. Pure AI/Rules",
+    "description": "The architecture page describes the \"Hybrid Trading System\" as a key concept, contrasting it with \"Pure Rules\" and \"Pure AI.\" It suggests this hybrid approach solves the trade-off between rigidity and unpredictability.",
+    "sourcePath": "/Users/shalitha/Library/Mobile Documents/iCloud~md~obsidian/Documents/metatrader/raw/sources/How the Tool Works (Architecture).md",
+    "affectedPages": [
+      "wiki/concepts/hybrid-trading-system.md"
+    ],
+    "searchQueries": [
+      "hybrid trading system rules vs ai comparison",
+      "deterministic trading strategies vs machine learning trading bots",
+      "advantages of rule-based trading with ai oversight"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-146",
+    "resolved": true,
+    "createdAt": 1782042149027,
+    "resolvedAction": "auto-resolved"
+  },
+  {
+    "type": "missing-page",
+    "title": "Windows VPS for Trading Automation",
+    "description": "The architecture relies heavily on a Windows VPS to run the MetaTrader 5 connection, as the Python bridge doesn't work on Mac. This is a specific infrastructure requirement for this tool.",
+    "sourcePath": "/Users/shalitha/Library/Mobile Documents/iCloud~md~obsidian/Documents/metatrader/raw/sources/How the Tool Works (Architecture).md",
+    "affectedPages": [
+      "wiki/entities/windows-vps.md"
+    ],
+    "searchQueries": [
+      "Windows VPS cost for trading bot hosting",
+      "Windows VPS requirements for MetaTrader 5 automation",
+      "best Windows VPS providers for trading bots"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-147",
+    "resolved": false,
+    "createdAt": 1782042149028
+  },
+  {
+    "type": "missing-page",
+    "title": "Claude API for Trading Decisions",
+    "description": "The tool uses **Claude** (Anthropic) for AI vetting, specifically mentioning `claude-opus-4-8` and `claude-sonnet-4-6` models. A dedicated page on the AI integration specifics would be useful.",
+    "sourcePath": "/Users/shalitha/Library/Mobile Documents/iCloud~md~obsidian/Documents/metatrader/raw/sources/How the Tool Works (Architecture).md",
+    "affectedPages": [
+      "wiki/entities/claude.md"
+    ],
+    "searchQueries": [
+      "Claude API trading integration examples",
+      "Anthropic Claude API latency vs cost",
+      "using LLMs for financial decision making safety"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-148",
+    "resolved": false,
+    "createdAt": 1782042149028
+  }
+]

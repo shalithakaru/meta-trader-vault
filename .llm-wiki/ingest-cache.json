@@ -1,0 +1,17 @@
+{
+  "entries": {
+    "How the Tool Works (Architecture).md": {
+      "hash": "d788ecf99a133d358047e792ec0b5e0b85df9b59f3eec56e1c941b8cdf75a80a",
+      "timestamp": 1782042150227,
+      "filesWritten": [
+        "wiki/sources/How the Tool Works (Architecture).md",
+        "wiki/entities/metaTrader-5.md",
+        "wiki/concepts/hybrid-trading-system.md",
+        "wiki/concepts/brain-hands-separation.md",
+        "wiki/concepts/fail-safe-ai-vetting.md",
+        "wiki/concepts/tick-loop.md",
+        "wiki/sources/How the Tool Works (Architecture).md"
+      ]
+    }
+  }
+}
